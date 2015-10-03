@@ -8,7 +8,7 @@ A quick introduction or task(s) explanation that /u/editedPosts is suppose to co
 
 ###### **Status: Inactive**
 
-###First Off Though, Here are the Languages Applicable for Use:
+#First Off Though, Here are the Languages Applicable for Use:
 
 
 
