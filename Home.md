@@ -8,7 +8,7 @@ A quick introduction or task(s) explanation that /u/editedPosts is suppose to co
 
 ###### **Status: Inactive**
 
-#First Off Though, Here are the Languages Applicable for Use:
+#First off Though, Here Are the Languages Applicable for Use:
 
 
 
@@ -61,7 +61,7 @@ Urdu| ur
 Vietnamese| vi
 Welsh| cy
 
-#How /u/pleaseTranslate is Used:
+#How /u/pleaseTranslate Is Used:
 
 ###Translating Your Own Message:
 
